@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Lost in the Internet Void</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body class="glitch-active">
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <header id="hud">
+                <div class="hud-item">
+                    <span class="label">FRAGMENTS:</span>
+                    <span id="score">0</span><span class="total">/5</span>
+                </div>
+                <div class="hud-item timer-hidden" id="timer-container">
+                    <span class="label">TIME:</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </header>
+
+            <div id="intro-overlay" class="overlay">
+                <div class="glitch-text" data-text="Oops. This page escaped.">Oops. This page escaped.</div>
+                <p class="subtitleText">The internet void has swallowed the URL. Help the Google Explorer recover 5 missing fragments to open the portal home.</p>
+                <div class="controls-hint">
+                    <span>ARROWS</span> or <span>MOUSE</span> to move
+                </div>
+                <button id="start-btn">ENTER THE VOID</button>
+            </div>
+
+            <div id="win-overlay" class="overlay hidden">
+                <div class="glitch-text success" data-text="PORTAL STABILIZED">PORTAL STABILIZED</div>
+                <p>All fragments collected. The path back is clear.</p>
+                <button id="home-btn">RETURN HOME</button>
+            </div>
+        </div>
+
+        <div id="curtain"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
